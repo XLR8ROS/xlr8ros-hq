@@ -21,6 +21,8 @@ artifacts:
         path: memory/Compound_Engineering/Core Integrity Lessons.md
       - repository: reginaldberry02-sys/EddieCore
         path: memory/Compound_Engineering/Core Integrity Lessons.md
+      - repository: reginaldberry02-sys/XOUICore
+        path: memory/Compound_Engineering/Core Integrity Lessons.md
   agent-core-navigation:
     source: canon/core-navigation.yaml
     hq_markdown: SOPs/Core Navigation.md
@@ -40,6 +42,8 @@ artifacts:
       - repository: XLR8ROS/PaigeCore
         path: NAVIGATION.md
       - repository: reginaldberry02-sys/EddieCore
+        path: NAVIGATION.md
+      - repository: reginaldberry02-sys/XOUICore
         path: NAVIGATION.md
   global-memory-contract:
     source: canon/global-memory-contract.yaml
@@ -61,6 +65,8 @@ artifacts:
         path: Global Memory Contract.md
       - repository: XLR8ROS/COCOCORE
         path: Global Memory Contract.md
+      - repository: reginaldberry02-sys/XOUICore
+        path: Global Memory Contract.md
   constitution:
     source: canon/constitution.yaml
     hq_markdown: Constitution.md
@@ -81,6 +87,8 @@ artifacts:
         path: Constitution.md
       - repository: XLR8ROS/COCOCORE
         path: Constitution.md
+      - repository: reginaldberry02-sys/XOUICore
+        path: Constitution.md
   xos-hq-operations-control-sop:
     source: canon/company-sop-xos-hq.yaml
     hq_markdown: Company SOP 4 XOS-HQ.md
@@ -100,6 +108,8 @@ artifacts:
       - repository: XLR8ROS/ALPHACORE-SR.
         path: Company SOP 4 XOS-HQ.md
       - repository: XLR8ROS/COCOCORE
+        path: Company SOP 4 XOS-HQ.md
+      - repository: reginaldberry02-sys/XOUICore
         path: Company SOP 4 XOS-HQ.md
   position-sop-ceo:
     source: canon/position-sop-ceo.yaml
@@ -162,3 +172,18 @@ artifacts:
     downstream:
       - repository: XLR8ROS/COCOCORE
         path: Position SOP 4 Senior Vice President of Executive Affairs.md
+  common-agent-operations:
+    source: canon/agents.yaml
+    hq_markdown: AGENTS.md
+    openclaw_workspaces: true
+    downstream:
+      - repository: reginaldberry02-sys/AlphaCore
+        path: AGENTS.md
+      - repository: reginaldberry02-sys/AddieCore
+        path: AGENTS.md
+      - repository: reginaldberry02-sys/QuanCore
+        path: AGENTS.md
+      - repository: XLR8ROS/CodiCore
+        path: AGENTS.md
+      - repository: reginaldberry02-sys/XOUICore
+        path: AGENTS.md
