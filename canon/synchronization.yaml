@@ -172,9 +172,16 @@ artifacts:
     downstream:
       - repository: XLR8ROS/COCOCORE
         path: Position SOP 4 Senior Vice President of Executive Affairs.md
-  common-agent-operations:
+  common-agent-operations-public-pointer:
     source: canon/agents.yaml
     hq_markdown: AGENTS.md
+    downstream:
+      - repository: XLR8ROS/CodiCore
+        path: AGENTS.md
+  common-agent-operations:
+    source_repository: XLR8ROS/XOS-EXECUTIVE-SUITE
+    source: canon/agents.yaml
+    source_markdown: AGENTS.md
     openclaw_workspaces: true
     downstream:
       - repository: reginaldberry02-sys/AlphaCore
@@ -182,8 +189,6 @@ artifacts:
       - repository: reginaldberry02-sys/AddieCore
         path: AGENTS.md
       - repository: reginaldberry02-sys/QuanCore
-        path: AGENTS.md
-      - repository: XLR8ROS/CodiCore
         path: AGENTS.md
       - repository: reginaldberry02-sys/XOUICore
         path: AGENTS.md

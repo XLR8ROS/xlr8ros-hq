@@ -7,7 +7,7 @@ import tempfile
 import yaml
 from sync_canon_mirrors import load_registry, rendered_content
 
-def sync_workspaces(hq):
+def sync_workspaces(hq, source_reader=None):
     registry = hq / "canon/synchronization.yaml"
     manifest = yaml.safe_load(registry.read_text())
     selected = {k for k, v in manifest["artifacts"].items() if v.get("openclaw_workspaces") is True}
@@ -17,7 +17,18 @@ def sync_workspaces(hq):
     _, (repo, src, dest, style), _ = entry
     if dest != "AGENTS.md":
         raise RuntimeError("Unexpected workspace mirror path")
-    data = rendered_content(repo, src, (hq / src).read_text(), dest, style)
+    if repo == "XLR8ROS/xlr8ros-hq":
+        source_text = (hq / src).read_text()
+    elif source_reader is not None:
+        blob, _ = source_reader(repo, src)
+        if blob is None:
+            raise RuntimeError("Private authoritative agent YAML unavailable")
+        source_text = blob.decode("utf-8")
+    else:
+        import subprocess, base64
+        raw = subprocess.check_output(["gh", "api", "/repos/" + repo + "/contents/" + src])
+        source_text = base64.b64decode(json.loads(raw)["content"]).decode("utf-8")
+    data = rendered_content(repo, src, source_text, dest, style)
     home = Path.home()
     root = home / ".openclaw"
     if root.is_symlink() or not root.is_dir():
