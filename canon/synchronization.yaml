@@ -192,3 +192,7 @@ artifacts:
         path: AGENTS.md
       - repository: reginaldberry02-sys/XOUICore
         path: AGENTS.md
+      - repository: XLR8ROS/COCOCORE
+        path: AGENTS.md
+      - repository: XLR8ROS/ALPHACORE-SR.
+        path: AGENTS.md
