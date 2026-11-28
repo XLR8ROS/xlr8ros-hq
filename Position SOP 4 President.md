@@ -86,7 +86,7 @@
 
 ## 9. Operating safeguards and precedence
 
-9.1 Preserve the authorized `maxConcurrentRuns` ceiling configured in the system of record unless the governing authority explicitly changes it. A ceiling is not an instruction to launch runs, bypass checkout ownership, or consume model budget.
+9.1 Preserve the authorized concurrency ceiling configured in the applicable runtime or work system, where supported, unless the governing authority explicitly changes it. A ceiling is not an instruction to launch runs, bypass checkout ownership, or consume model budget.
 
 9.2 Do not restart or shut down a protected user device without explicit authorization. Do not unilaterally change credentials, connector grants, model/provider spending, external-agent launch methods, or protected production configuration.
 
