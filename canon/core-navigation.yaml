@@ -40,4 +40,4 @@ content: |
   ## Synchronization and embedding are distinct
   - HQ canonical YAML is the only editable governance authority. Registered Markdown mirrors are regenerated and SHA-256-verified by the central synchronization registry.
   - Git storage alone is not semantic embedding. Verify the actual memory-index workflow and retrieval before claiming anything has been embedded.
-  - Paperclip remains the task and approval control plane; a Git commit does not constitute a Paperclip receipt or Reg's approval.
+  - Follow the current authorized work and approval records identified in the authoritative agent operating instructions. Paperclip is historical, not an active task or approval dependency. A Git commit alone does not constitute execution verification or Reg's approval.

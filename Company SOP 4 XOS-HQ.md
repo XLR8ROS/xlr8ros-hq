@@ -266,6 +266,8 @@
 
 ### 4.8 Mandatory Agent Runtime Identity and Authentication
 
+**Current runtime applicability (2026-12-01):** The identity, authorization, evidence and non-impersonation requirements apply to every active runtime. Paperclip-specific procedures below are historical and do not authorize reconnecting to a deprecated control plane. Managed agents must authenticate through the current authorized runtime and its own approved credential and connector mechanisms, as defined in the authoritative private agent operating instructions. A legacy integration failure is not a blocker for work supported by a verified current route. Independent external agents retain their own authorized runtime and connectors.
+
 4.8.1 Every XOS agent MUST enter each new runtime as a specific provisioned XOS agent, never as an anonymous, default, borrowed, or identity-free process. This governs manual and scheduled starts, restarts, continuations, external ChatGPT agents, internal Paperclip agents, and tool-driven executions.
 
 4.8.2 Before executing an assignment, bind and verify the agent's persistent identity, company, authenticated account or agent credential, permission scope, and actual execution/session context. A model name, persona label, operating-system login, or self-declared prompt identity is not authentication.
